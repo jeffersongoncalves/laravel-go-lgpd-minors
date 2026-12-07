@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD Minors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-minors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-minors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-minors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-minors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd-minors?style=flat-square)](LICENSE.md)
+
 Children and adolescents online (ECA Digital, Lei 15.211/2025, Decreto 12.880/2026) for [Laravel for Go](https://go.laravel.com): keep an age band instead of the birth date, from age assurance results that expire; treat users with no result as minors when the product is likely accessed by them; link accounts of children and young adolescents to a guardian; allow profiling only for reliably verified adults; suspend accounts with an appeal; and guard routes with `EnsureVerifiedAdult` and `BlockSuspended`.
 
 Go port of [jeffersongoncalves/laravel-lgpd-minors](https://github.com/jeffersongoncalves/laravel-lgpd-minors).
